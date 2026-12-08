@@ -16,9 +16,9 @@
 
 ## 📸 Screenshots
 
-\<p align="center">   \<img src="ScreenShot-1.png" alt="User Cards Screenshot 1" width="85%" />   \<br />   \<em>User Card Generator Interface\</em> \</p>
+<p align="center">   \<img src="ScreenShot-1.png" alt="User Cards Screenshot 1" width="85%" />   \<br />   \<em>User Card Generator Interface\</em> \</p>
 
-\<p align="center">   \<img src="ScreenShot-2.png" alt="User Cards Screenshot 2" width="85%" />   \<br />   \<em>Generated User Cards\</em> \</p>
+<p align="center">   \<img src="ScreenShot-2.png" alt="User Cards Screenshot 2" width="85%" />   \<br />   \<em>Generated User Cards\</em> \</p>
 
 ---
 
