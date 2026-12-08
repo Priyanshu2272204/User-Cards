@@ -1,8 +1,16 @@
 # 👤 User Cards
 
-\<p align="center">   A simple and interactive User Card Generator built with HTML, Tailwind CSS, and JavaScript.   \<br />   Create personalized profile cards by filling out a form and see them appear dynamically on the screen. \</p>
+<p align="center">
+  A simple and interactive User Card Generator built with HTML, Tailwind CSS, and JavaScript.
+  <br>
+  Create personalized profile cards by filling out a form and see them appear dynamically on the screen.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
 ---
 
@@ -89,8 +97,8 @@ It demonstrates how user input can be collected through a form and used to dynam
 
 ---
 
-\<p align="center">
-&#x20; If you like this project, consider giving it a ⭐ on GitHub!
-&#x20; \<br />\<br />
-&#x20; \<b>Built with ❤️ using HTML, Tailwind CSS & JavaScript.\</b>
-\</p>
+<p align="center">
+  If you like this project, consider giving it a ⭐ on GitHub!
+  <br><br>
+  <strong>Built with ❤️ using HTML, Tailwind CSS & JavaScript.</strong>
+</p>
